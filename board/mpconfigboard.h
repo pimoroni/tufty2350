@@ -18,6 +18,8 @@
 // run search for large allocations.
 #define MICROPY_BYTES_PER_GC_BLOCK (32)
 
+#define MICROPY_GC_ALLOC_COUNTERS (1)
+
 #define MICROPY_HW_VM_IN_RAM (1)   // OPTIONAL: ~+20% interp, costs ~6 KB SRAM (.data)
                                    //  - Tufty's SRAM is nearly full (framebuffer + PicoVector),
                                    //    so only keep this if the build still links.
